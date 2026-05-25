@@ -1,0 +1,4 @@
+interface:
+  display_name: "Resume Beautifier"
+  short_description: "Turn resume content into self-contained A4 HTML/PDF"
+  default_prompt: "Use $resume-beautifier to turn my resume content into a polished A4 HTML resume with self-contained export-ready PNG/PDF output, including embedded html2canvas for local file export."
