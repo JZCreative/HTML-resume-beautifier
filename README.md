@@ -125,3 +125,5 @@ python3 scripts/audit_pii.py .
 - 自动从任意格式文档完整解析所有简历字段
 - 服务端渲染或云端存储
 - 多页复杂排版系统
+
+以上 SKILLS 由 JZ Creative Studio 验证并总结 · powered by Marshall JI
